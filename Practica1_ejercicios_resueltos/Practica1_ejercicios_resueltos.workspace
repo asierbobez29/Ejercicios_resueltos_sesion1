@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="Practica1_ejercicios_resueltos" Database="" Version="10000">
+  <Project Name="Ej1" Path="Ej1/Ej1.project" Active="Yes"/>
+  <Project Name="Ej2" Path="Ej2/Ej2.project"/>
+  <Project Name="Ej3" Path="Ej3/Ej3.project"/>
+  <Project Name="Ej4" Path="Ej4/Ej4.project"/>
+  <Project Name="Ej5" Path="Ej5/Ej5.project"/>
+  <Project Name="Ej6" Path="Ej6/Ej6.project"/>
+  <Project Name="Ej7" Path="Ej7/Ej7.project"/>
+  <Project Name="Ej8" Path="Ej8/Ej8.project"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="Ej1" ConfigName="Debug"/>
+      <Project Name="Ej2" ConfigName="Debug"/>
+      <Project Name="Ej3" ConfigName="Debug"/>
+      <Project Name="Ej4" ConfigName="Debug"/>
+      <Project Name="Ej5" ConfigName="Debug"/>
+      <Project Name="Ej6" ConfigName="Debug"/>
+      <Project Name="Ej7" ConfigName="Debug"/>
+      <Project Name="Ej8" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="Ej1" ConfigName="Release"/>
+      <Project Name="Ej2" ConfigName="Release"/>
+      <Project Name="Ej3" ConfigName="Release"/>
+      <Project Name="Ej4" ConfigName="Release"/>
+      <Project Name="Ej5" ConfigName="Release"/>
+      <Project Name="Ej6" ConfigName="Release"/>
+      <Project Name="Ej7" ConfigName="Release"/>
+      <Project Name="Ej8" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
