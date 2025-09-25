@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CodeLite_Workspace Name="Practica1_ejercicios_resueltos" Database="" Version="10000">
-  <Project Name="Ej1" Path="Ej1/Ej1.project" Active="Yes"/>
-  <Project Name="Ej2" Path="Ej2/Ej2.project"/>
-  <Project Name="Ej3" Path="Ej3/Ej3.project"/>
-  <Project Name="Ej4" Path="Ej4/Ej4.project"/>
-  <Project Name="Ej5" Path="Ej5/Ej5.project"/>
-  <Project Name="Ej6" Path="Ej6/Ej6.project"/>
-  <Project Name="Ej7" Path="Ej7/Ej7.project"/>
-  <Project Name="Ej8" Path="Ej8/Ej8.project"/>
+  <Project Name="Ej1" Path="Ej1/Ej1.project" Active="No"/>
+  <Project Name="Ej2" Path="Ej2/Ej2.project" Active="No"/>
+  <Project Name="Ej3" Path="Ej3/Ej3.project" Active="No"/>
+  <Project Name="Ej4" Path="Ej4/Ej4.project" Active="No"/>
+  <Project Name="Ej5" Path="Ej5/Ej5.project" Active="No"/>
+  <Project Name="Ej6" Path="Ej6/Ej6.project" Active="No"/>
+  <Project Name="Ej7" Path="Ej7/Ej7.project" Active="No"/>
+  <Project Name="Ej8" Path="Ej8/Ej8.project" Active="No"/>
+  <Project Name="Pasoreferencia" Path="Pasoreferencia/Pasoreferencia.project" Active="No"/>
+  <Project Name="Pasoargumentos" Path="Pasoargumentos/Pasoargumentos.project" Active="No"/>
+  <Project Name="Ej9" Path="Ej9/Ej9.project" Active="No"/>
+  <Project Name="Ej10" Path="Ej10/Ej10.project" Active="No"/>
+  <Project Name="Ej11" Path="Ej11/Ej11.project" Active="No"/>
+  <Project Name="Ej1" Path="Ej1/Ej1.project" Active="No"/>
+  <Project Name="Ej12" Path="Ej12/Ej12.project" Active="Yes"/>
   <BuildMatrix>
     <WorkspaceConfiguration Name="Debug">
       <Environment/>
@@ -19,6 +26,13 @@
       <Project Name="Ej6" ConfigName="Debug"/>
       <Project Name="Ej7" ConfigName="Debug"/>
       <Project Name="Ej8" ConfigName="Debug"/>
+      <Project Name="Pasoreferencia" ConfigName="Debug"/>
+      <Project Name="Pasoargumentos" ConfigName="Debug"/>
+      <Project Name="Ej9" ConfigName="Debug"/>
+      <Project Name="Ej10" ConfigName="Debug"/>
+      <Project Name="Ej11" ConfigName="Debug"/>
+      <Project Name="Ej1" ConfigName="Debug"/>
+      <Project Name="Ej12" ConfigName="Debug"/>
     </WorkspaceConfiguration>
     <WorkspaceConfiguration Name="Release">
       <Environment/>
@@ -30,6 +44,13 @@
       <Project Name="Ej6" ConfigName="Release"/>
       <Project Name="Ej7" ConfigName="Release"/>
       <Project Name="Ej8" ConfigName="Release"/>
+      <Project Name="Pasoreferencia" ConfigName="Release"/>
+      <Project Name="Pasoargumentos" ConfigName="Release"/>
+      <Project Name="Ej9" ConfigName="Release"/>
+      <Project Name="Ej10" ConfigName="Release"/>
+      <Project Name="Ej11" ConfigName="Release"/>
+      <Project Name="Ej1" ConfigName="Release"/>
+      <Project Name="Ej12" ConfigName="Release"/>
     </WorkspaceConfiguration>
   </BuildMatrix>
 </CodeLite_Workspace>
