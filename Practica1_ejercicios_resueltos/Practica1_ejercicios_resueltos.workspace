@@ -14,11 +14,15 @@
   <Project Name="Ej10" Path="Ej10/Ej10.project" Active="No"/>
   <Project Name="Ej11" Path="Ej11/Ej11.project" Active="No"/>
   <Project Name="Ej1" Path="Ej1/Ej1.project" Active="No"/>
-  <Project Name="Ej12" Path="Ej12/Ej12.project" Active="Yes"/>
+  <VirtualDirectory Name="sesion3">
+    <Project Name="Ej13" Path="Ej13/Ej13.project" Active="No"/>
+    <Project Name="Pilas" Path="Pilas/Pilas.project" Active="Yes"/>
+    <Project Name="Colas" Path="Colas/Colas.project" Active="No"/>
+  </VirtualDirectory>
+  <Project Name="Ej12" Path="Ej12/Ej12.project" Active="No"/>
   <BuildMatrix>
     <WorkspaceConfiguration Name="Debug">
       <Environment/>
-      <Project Name="Ej1" ConfigName="Debug"/>
       <Project Name="Ej2" ConfigName="Debug"/>
       <Project Name="Ej3" ConfigName="Debug"/>
       <Project Name="Ej4" ConfigName="Debug"/>
@@ -32,11 +36,15 @@
       <Project Name="Ej10" ConfigName="Debug"/>
       <Project Name="Ej11" ConfigName="Debug"/>
       <Project Name="Ej1" ConfigName="Debug"/>
+      <Project Name="Ej1" ConfigName="Debug"/>
+      <Project Name="Ej13" ConfigName="Debug"/>
       <Project Name="Ej12" ConfigName="Debug"/>
+      <Project Name="Pilas" ConfigName="Debug"/>
+      <Project Name="Pilas" ConfigName="Debug"/>
+      <Project Name="Colas" ConfigName="Debug"/>
     </WorkspaceConfiguration>
     <WorkspaceConfiguration Name="Release">
       <Environment/>
-      <Project Name="Ej1" ConfigName="Release"/>
       <Project Name="Ej2" ConfigName="Release"/>
       <Project Name="Ej3" ConfigName="Release"/>
       <Project Name="Ej4" ConfigName="Release"/>
@@ -50,7 +58,12 @@
       <Project Name="Ej10" ConfigName="Release"/>
       <Project Name="Ej11" ConfigName="Release"/>
       <Project Name="Ej1" ConfigName="Release"/>
+      <Project Name="Ej1" ConfigName="Release"/>
+      <Project Name="Ej13" ConfigName="Release"/>
       <Project Name="Ej12" ConfigName="Release"/>
+      <Project Name="Pilas" ConfigName="Release"/>
+      <Project Name="Pilas" ConfigName="Release"/>
+      <Project Name="Colas" ConfigName="Release"/>
     </WorkspaceConfiguration>
   </BuildMatrix>
 </CodeLite_Workspace>
